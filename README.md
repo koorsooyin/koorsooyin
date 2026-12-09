@@ -37,6 +37,19 @@ Websites & web apps
   <img src="https://img.shields.io/badge/Camtasia-1C9B48?style=flat-square" alt="Camtasia">
 </p>
 
+### 🗂️ Projects
+
+| Project | What it is |
+|---|---|
+| 🎨 [**Design Portfolio**](https://koorsooyin.github.io/design-portfolio/) · [code](https://github.com/koorsooyin/design-portfolio) | Flyers, social media ads, business cards and certificates I designed |
+| 🌐 [**Koorsooyin Website**](https://koorsooyin.github.io/koorsooyin-website/) · [code](https://github.com/koorsooyin/koorsooyin-website) | Landing page for my online academy, hand-coded in HTML/CSS/JS |
+
+<p>
+  <a href="https://koorsooyin.github.io/design-portfolio/"><img src="https://raw.githubusercontent.com/koorsooyin/design-portfolio/main/images/thumbs/koorsooyin-courses-social-ad.jpg" width="200" alt="Course ad design"></a>
+  <a href="https://koorsooyin.github.io/design-portfolio/"><img src="https://raw.githubusercontent.com/koorsooyin/design-portfolio/main/images/thumbs/online-webinar-social-post.jpg" width="200" alt="Webinar post design"></a>
+  <a href="https://koorsooyin.github.io/design-portfolio/"><img src="https://raw.githubusercontent.com/koorsooyin/design-portfolio/main/images/thumbs/koorsooyin-skills-social-ad.jpg" width="200" alt="Skills ad design"></a>
+</p>
+
 ### 📚 What I teach
 
 | Course area | Tools |
@@ -49,3 +62,4 @@ Websites & web apps
 ### 🌐 Find me
 
 - 🌍 Website: [koorsooyin.com](https://koorsooyin.com)
+- 🎨 Design portfolio: [koorsooyin.github.io/design-portfolio](https://koorsooyin.github.io/design-portfolio/)
